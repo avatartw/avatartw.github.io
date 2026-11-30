@@ -89787,3 +89787,4 @@
 @@||redirect.appmetrica.yandex.com^
 @@||zbj.com^
 @@||app-advertise.zhihuishu.com^
+@@||target.microsoft.com^
